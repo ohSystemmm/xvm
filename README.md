@@ -31,18 +31,18 @@ ROM, then run it:
 
 
 ```sh
-# Generate ROM
+# Generate default ROM
 make rom/asm/rom.asm ROM_OUT=rom/bin/rom.bin
 
-# Run xvm using generated ROM
+# Run xvm using default ROM
 make run rom/bin/rom.bin
 ```
 
 ```sh
-# Generate ROM
+# Generate animated ROM
 make rom/asm/animated_rom.asm ROM_OUT=rom/bin/animated_rom.bin
 
-# Run xvm using default ROM
+# Run xvm using animated ROM
 make run rom/bin/animated_rom.bin
 ```
 
